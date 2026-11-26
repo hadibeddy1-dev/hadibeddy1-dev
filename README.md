@@ -18,6 +18,7 @@
 | Projet | Ce que c'est | Technos |
 |---|---|---|
 | [charh.tv](https://github.com/hadibeddy1-dev/charh-tv) | Appli de rencontres vidéo aléatoires en temps réel, installable sur mobile | JavaScript, WebRTC, Supabase, Capacitor |
+| [PREFAK](https://github.com/hadibeddy1-dev/prefak-erp-web) | Mini-ERP web hors ligne : stock, production, ventes, finances, scan QR, exports PDF/Excel | JavaScript, IndexedDB, Chart.js |
 | [Boutique PHP](https://github.com/hadibeddy1-dev/boutique-php-mvc) | Application CRUD en architecture MVC, conteneurisée | PHP, PDO, MySQL, Docker |
 | [Galaga](https://github.com/hadibeddy1-dev/galaga-java) | Remake du jeu d'arcade en binôme, conçu en UML | Java, POO, UML |
 | [Décimales de π](https://github.com/hadibeddy1-dev/decimales-pi) | Algorithmes de Machin et BBP, avec rapport mathématique | Python, LaTeX |
